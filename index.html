@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MovieFinder — Search & Discover Movies</title>
+  <meta name="description" content="Search movies via the OMDb API, view full details, and save favorites for your session." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="#/" class="logo">🎬 MovieFinder</a>
+      <nav class="nav-links">
+        <a href="#/" class="nav-link" data-route="home">Search</a>
+        <a href="#/favorites" class="nav-link" data-route="favorites">
+          Favorites <span id="favCount" class="fav-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== APP ROOT =====================
+       Router.js swaps the content of this element on every
+       hash change. No full page reload ever happens.        -->
+  <main id="app" class="app-container"></main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>
+      Front-End Internship &middot; Week 4 Capstone Project &middot;
+      Data from <a href="https://www.omdbapi.com/" target="_blank" rel="noopener">OMDb API</a>
+    </p>
+  </footer>
+
+  <!-- ===================== SCRIPTS =====================
+       Loaded as plain scripts (not ES modules) so the app
+       also works when opened directly from the file system
+       (file://) and not only from a web server.              -->
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/detail.js"></script>
+  <script src="js/pages/favorites.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
